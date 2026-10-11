@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" href="214-logo.png" />
 
   <meta name="description" content="214 — One dish. Ghee Pongal and Soya Curry, home-cooked, no onion, no garlic. ₹120 per plate. ₹12 goes directly to Kainchi Dham Trust. Beginning in Hyderabad." />
-  <meta name="keywords" content="214, Kainchi Dham, Neem Karoli Baba, bhog, pure food, ghee pongal, soya curry, Hyderabad, prasad, sattvic food" />
+  <meta name="keywords" content="214, Kainchi Dham, Neem Karoli Baba, bhog, pure food, ghee pongal, soya curry, Hyderabad, prasad, sattvic food, no onion no garlic, home cooked, FSSAI registered" />
 
   <meta property="og:title" content="214 · A Bhog offered to Baba Shri Neem Karoli Maharaj Ji" />
   <meta property="og:description" content="One dish. Ghee Pongal and Soya Curry. ₹108 the bhog. ₹12 Baba's share. ₹120 your plate." />
@@ -360,6 +360,51 @@
     .testimonial-title { font-size: 13px; color: var(--ink-soft); margin-top: 6px; font-style: italic; line-height: 1.6; }
     .testimonial-award { font-size: 12px; color: var(--gold-muted); margin-top: 4px; letter-spacing: 0.05em; }
 
+    /* ── Nutrition ── */
+    #nutrition { background: var(--ivory); }
+    .nutrition-intro {
+      font-size: 15px; color: var(--ink-soft);
+      max-width: 560px; margin: 0 auto 32px; line-height: 1.8;
+    }
+    .nutrition-table-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      margin: 0 auto 20px; max-width: 560px;
+    }
+    .nutrition-table {
+      width: 100%; border-collapse: collapse;
+      font-family: 'Noto Serif', serif; font-size: 15px;
+    }
+    .nutrition-table thead tr {
+      border-bottom: 2px solid var(--gold);
+    }
+    .nutrition-table th {
+      font-family: 'Cinzel', serif; font-size: 11px;
+      letter-spacing: 0.12em; color: var(--gold-muted);
+      padding: 10px 14px; text-align: left;
+      text-transform: uppercase; font-weight: 600;
+    }
+    .nutrition-table th.nt-val { text-align: right; }
+    .nutrition-table td { padding: 10px 14px; vertical-align: middle; }
+    .nutrition-table td.nt-val { text-align: right; color: var(--ink); }
+    .nutrition-table tbody tr { border-bottom: 1px solid var(--cream-border); }
+    .nutrition-table tbody tr:last-child { border-bottom: none; }
+    .nt-energy td { font-weight: 600; }
+    .nt-energy td.nt-val { color: var(--sindoor); font-size: 16px; }
+    .nt-plate { background: rgba(201,168,76,0.07); font-weight: 600; }
+    .nt-sub td { color: var(--ink-soft); font-size: 14px; }
+    .nt-indent { padding-left: 32px !important; }
+    .nt-param { color: var(--ink); text-align: left; }
+    .nutrition-footnote {
+      font-size: 12px; color: var(--ink-soft); opacity: 0.65;
+      margin-top: 12px; line-height: 1.7;
+      max-width: 560px; margin-left: auto; margin-right: auto;
+    }
+    @media (max-width: 480px) {
+      .nutrition-table { font-size: 13px; }
+      .nutrition-table td, .nutrition-table th { padding: 8px 10px; }
+      .nt-indent { padding-left: 22px !important; }
+    }
+
     /* ── Footer ── */
     footer {
       background: var(--ink); color: rgba(253,246,232,0.45);
@@ -385,6 +430,7 @@
     <nav aria-label="Site sections">
       <ul class="header-nav">
         <li><a href="#dish"><span class="en">Bhog</span><span class="hi devanagari">भोग</span></a></li>
+        <li><a href="#nutrition"><span class="en">Nutrition</span><span class="hi devanagari">पोषण</span></a></li>
         <li><a href="#system"><span class="en">214</span><span class="hi devanagari">214</span></a></li>
         <li><a href="#vow"><span class="en">The Vow</span><span class="hi devanagari">संकल्प</span></a></li>
         <li><a href="/story"><span class="en">Story</span><span class="hi devanagari">कहानी</span></a></li>
@@ -488,6 +534,116 @@
         <span class="hi devanagari">₹120 प्रति थाली · बाबा का हिस्सा शामिल · <a href="#vow" style="color:var(--gold-muted);">देखें कैसे</a></span>
       </p>
     </div>
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- NUTRITION -->
+<section id="nutrition" aria-labelledby="nutrition-heading">
+  <div class="section" style="text-align:center;">
+    <span class="section-eyebrow en">WHAT'S IN YOUR PLATE</span>
+    <span class="section-eyebrow-hi devanagari">आपकी थाली में क्या है</span>
+
+    <h2 id="nutrition-heading">
+      <span class="en">Lab-tested. Clean numbers.</span>
+      <span class="hi devanagari">लैब-परीक्षित. स्वच्छ संख्याएँ.</span>
+    </h2>
+
+    <div class="divider"></div>
+
+    <p class="nutrition-intro en">Every plate of Bh.OG is NABL-accredited lab tested. No guesswork, no approximations. These are the actual numbers — per 320g plate, per 100g — from Megsan Labs Report No. FWTR032270.</p>
+    <p class="nutrition-intro hi devanagari">Bh.OG की हर थाली NABL-मान्यता प्राप्त लैब द्वारा परीक्षित है। कोई अनुमान नहीं, कोई अनुमानित संख्या नहीं। ये वास्तविक आंकड़े हैं — 320g थाली और 100g के अनुसार — Megsan Labs रिपोर्ट सं. FWTR032270 से।</p>
+
+    <div class="nutrition-table-wrap">
+      <table class="nutrition-table" aria-label="Nutritional information per plate">
+        <thead>
+          <tr>
+            <th class="nt-param">
+              <span class="en">Nutrient</span>
+              <span class="hi devanagari">पोषक तत्व</span>
+            </th>
+            <th class="nt-val">
+              <span class="en">Per 100g</span>
+              <span class="hi devanagari">प्रति 100g</span>
+            </th>
+            <th class="nt-val nt-plate">
+              <span class="en">Per Plate<br><small>(320g)</small></span>
+              <span class="hi devanagari">प्रति थाली<br><small>(320g)</small></span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="nt-energy">
+            <td class="nt-param">
+              <span class="en">Energy</span>
+              <span class="hi devanagari">ऊर्जा</span>
+            </td>
+            <td class="nt-val">99.80 kcal</td>
+            <td class="nt-val nt-plate">319 kcal</td>
+          </tr>
+          <tr>
+            <td class="nt-param">
+              <span class="en">Carbohydrate</span>
+              <span class="hi devanagari">कार्बोहाइड्रेट</span>
+            </td>
+            <td class="nt-val">13.18 g</td>
+            <td class="nt-val nt-plate">42.2 g</td>
+          </tr>
+          <tr>
+            <td class="nt-param">
+              <span class="en">Protein</span>
+              <span class="hi devanagari">प्रोटीन</span>
+            </td>
+            <td class="nt-val">4.07 g</td>
+            <td class="nt-val nt-plate">13.0 g</td>
+          </tr>
+          <tr>
+            <td class="nt-param">
+              <span class="en">Total Fat</span>
+              <span class="hi devanagari">कुल वसा</span>
+            </td>
+            <td class="nt-val">3.44 g</td>
+            <td class="nt-val nt-plate">11.0 g</td>
+          </tr>
+          <tr class="nt-sub">
+            <td class="nt-param nt-indent">
+              <span class="en">of which Saturated</span>
+              <span class="hi devanagari">जिसमें संतृप्त</span>
+            </td>
+            <td class="nt-val">1.65 g</td>
+            <td class="nt-val nt-plate">5.3 g</td>
+          </tr>
+          <tr class="nt-sub">
+            <td class="nt-param nt-indent">
+              <span class="en">of which Trans</span>
+              <span class="hi devanagari">जिसमें ट्रांस</span>
+            </td>
+            <td class="nt-val">BLQ</td>
+            <td class="nt-val nt-plate">BLQ</td>
+          </tr>
+          <tr>
+            <td class="nt-param">
+              <span class="en">Dietary Fibre</span>
+              <span class="hi devanagari">आहार रेशा</span>
+            </td>
+            <td class="nt-val">4.28 g</td>
+            <td class="nt-val nt-plate">13.7 g</td>
+          </tr>
+          <tr>
+            <td class="nt-param">
+              <span class="en">Sodium</span>
+              <span class="hi devanagari">सोडियम</span>
+            </td>
+            <td class="nt-val">0.62 g</td>
+            <td class="nt-val nt-plate">1.98 g</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="nutrition-footnote en">BLQ = Below Limit of Quantification &nbsp;·&nbsp; Serving size: 320g &nbsp;·&nbsp; Tested by Megsan Labs (NABL Accredited), Hyderabad &nbsp;·&nbsp; Report No. FWTR032270, dated 10 Oct 2026</p>
+    <p class="nutrition-footnote hi devanagari">BLQ = मापन सीमा से कम &nbsp;·&nbsp; सर्विंग साइज: 320g &nbsp;·&nbsp; परीक्षण: Megsan Labs (NABL मान्यता प्राप्त), हैदराबाद &nbsp;·&nbsp; रिपोर्ट सं. FWTR032270, दिनांक 10 अक्टूबर 2026</p>
   </div>
 </section>
 
