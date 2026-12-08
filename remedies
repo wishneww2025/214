@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>214 Remedies · Faith Over Fear</title>
+  <meta name="description" content="Simple home remedies. Energised by practitioners. Used daily by the people who make them available to you." />
+  <meta property="og:title" content="214 Remedies · Faith Over Fear" />
+  <meta property="og:description" content="Simple home remedies. Energised by practitioners. Used daily by the people who make them available to you." />
+  <meta property="og:url" content="https://214.co.in/remedies" />
+
+  <link rel="icon" href="214-Final1.png" type="image/png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --sindoor: #E34234;
+      --gold: #C9A84C;
+      --offwhite: #FAF7F0;
+      --charcoal: #2C2C2C;
+      --saffron: #FF7518;
+      --light-border: rgba(201,168,76,0.25);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--offwhite);
+      color: var(--charcoal);
+      font-family: 'Noto Serif', Georgia, serif;
+      line-height: 1.7;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--offwhite);
+      border-bottom: 1px solid var(--light-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1.5rem;
+    }
+
+    nav a.home-link {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      color: var(--charcoal);
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+    }
+
+    nav img.nav-logo {
+      height: 32px;
+      width: auto;
+    }
+
+    nav .nav-cta {
+      background: var(--sindoor);
+      color: #fff;
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.45rem 1rem;
+      border-radius: 2px;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .hero .eyebrow {
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 7vw, 3.5rem);
+      font-weight: 700;
+      color: var(--sindoor);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .hero .sub {
+      font-family: 'Noto Serif', serif;
+      font-style: italic;
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: var(--charcoal);
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* GOLD DIVIDER */
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 2.5rem auto;
+    }
+
+    /* STORY SECTION */
+    .story {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .story h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+    }
+
+    .story p {
+      font-size: 1rem;
+      color: var(--charcoal);
+      margin-bottom: 1rem;
+    }
+
+    .story p:last-child { margin-bottom: 0; }
+
+    /* PRODUCTS */
+    .products {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .products h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      background: var(--light-border);
+      border: 1px solid var(--light-border);
+    }
+
+    .product-card {
+      background: var(--offwhite);
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.5rem 1.5rem;
+      align-items: start;
+    }
+
+    .product-card .name {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    .product-card .qty {
+      font-family: 'Noto Serif', serif;
+      font-size: 0.8rem;
+      color: var(--gold);
+      font-weight: 600;
+      white-space: nowrap;
+      padding-top: 0.15rem;
+    }
+
+    .product-card .usage {
+      font-family: 'Noto Serif', serif;
+      font-size: 0.9rem;
+      color: #555;
+      grid-column: 1 / -1;
+      font-style: italic;
+    }
+
+    /* PRICE ON REQUEST */
+    .price-note {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .price-note p {
+      font-family: 'Noto Serif', serif;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    .price-note strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: var(--charcoal);
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* ORDER */
+    .order {
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .order h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .order p {
+      font-size: 0.95rem;
+      color: #666;
+      margin-bottom: 2rem;
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background: var(--sindoor);
+      color: #fff;
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 1rem 2.5rem;
+      border-radius: 2px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-family: 'Noto Serif', serif;
+      font-size: 0.8rem;
+      color: #999;
+    }
+
+    footer a {
+      color: var(--sindoor);
+      text-decoration: none;
+      font-family: 'Caveat', cursive;
+      font-size: 1rem;
+    }
+
+    footer .practitioner {
+      margin-top: 0.5rem;
+      font-style: italic;
+    }
+
+    /* TABLET+ */
+    @media (min-width: 600px) {
+      .product-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .product-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="home-link">
+      <img src="RamSitaRam.png" alt="214" class="nav-logo" />
+    </a>
+    <a href="https://wa.me/916361769435?text=Jai%20Baba%20%F0%9F%99%8F%20I%27d%20like%20to%20know%20more%20about%20214%20remedies" class="nav-cta" target="_blank" rel="noopener">Enquire</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="eyebrow">214 Remedies</p>
+    <h1>Faith Over Fear</h1>
+    <p class="sub">Simple home remedies. Energised by practitioners. Used daily by the people who make them available to you.</p>
+  </section>
+
+  <!-- STORY -->
+  <section class="story">
+    <h2>What is this?</h2>
+    <p>During Sade Sati, Shravan visited shrines, gurus, and astrologers across India. What actually helped was not expensive. It was simple: rock salt in the mop water, yellow mustard at the door, a lamp lit with intention.</p>
+    <p>214 remedies are those same simple practices. Energised by Amma, a practitioner in Hyderabad who has been serving over 50 families daily for years. Every batch is energised in one session. Every product reaches you as it was meant to be used.</p>
+    <p>No fear-selling. No inflated claims. Just practice.</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <h2>The Range</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <span class="name">Yellow Mustard</span>
+        <span class="qty">50g</span>
+        <span class="usage">Sprinkle a pinch at your front door every morning.</span>
+      </div>
+
+      <div class="product-card">
+        <span class="name">Rock Salt</span>
+        <span class="qty">100g</span>
+        <span class="usage">Add to your mop water. Use as you clean.</span>
+      </div>
+
+      <div class="product-card">
+        <span class="name">Rose Water</span>
+        <span class="qty">100ml</span>
+        <span class="usage">Sprinkle lightly inside your home.</span>
+      </div>
+
+      <div class="product-card">
+        <span class="name">Mustard Oil</span>
+        <span class="qty">30ml</span>
+        <span class="usage">Add to your temple lamp or Tulsi diya. With ajwain, a traditional remedy for joint pain.</span>
+      </div>
+
+      <div class="product-card">
+        <span class="name">Black Sesame Seeds</span>
+        <span class="qty">50g</span>
+        <span class="usage">Mix with black cumin and burn as instructed.</span>
+      </div>
+
+      <div class="product-card">
+        <span class="name">Fitkari</span>
+        <span class="qty">50g</span>
+        <span class="usage">Burn on a tawa or candle.</span>
+      </div>
+
+      <div class="product-card">
+        <span class="name">Puja Oil</span>
+        <span class="qty">30ml</span>
+        <span class="usage">A blend of five sacred oils. For your temple lamp and daily ritual.</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRICE NOTE -->
+  <section class="price-note">
+    <strong>Price on request.</strong>
+    <p>These are made in small batches. Availability is limited.</p>
+  </section>
+
+  <!-- ORDER -->
+  <section class="order">
+    <h2>Enquire or Order</h2>
+    <p>Message us on WhatsApp and we will get back to you.</p>
+    <a class="whatsapp-btn" href="https://wa.me/916361769435?text=Jai%20Baba%20%F0%9F%99%8F%20I%27d%20like%20to%20know%20more%20about%20214%20remedies" target="_blank" rel="noopener">Order on WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="/">214.co.in</a>
+    <p class="practitioner">Energised by Amma, Hyderabad.</p>
+    <p style="margin-top:0.5rem;">An offering of WishNeww Ventures.</p>
+  </footer>
+
+</body>
+</html>
