@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bh.OG Food · 214</title>
+  <meta name="description" content="Ghee Pongal and Soya Curry. Cooked without onion or garlic. Offered to Baba Neem Karoli Maharaj Ji. ₹12 from every plate goes to Kainchi Dham Trust." />
+  <meta property="og:title" content="Bh.OG Food · 214" />
+  <meta property="og:description" content="Ghee Pongal & Soya Curry. No onion. No garlic. ₹12 from every plate goes to Kainchi Dham Trust." />
+  <meta property="og:image" content="Offering.jpg" />
+  <link rel="icon" href="214-Final1.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sindoor: #E34234;
+      --gold: #C9A84C;
+      --offwhite: #FAF7F0;
+      --charcoal: #2C2C2C;
+      --light-border: rgba(201,168,76,0.25);
+      --muted: #666;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--offwhite); color: var(--charcoal); font-family: 'Noto Serif', Georgia, serif; line-height: 1.75; }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--offwhite);
+      border-bottom: 1px solid var(--light-border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.75rem 1.5rem; gap: 1rem;
+    }
+    nav img.nav-logo { height: 32px; width: auto; }
+    nav .nav-links { display: flex; gap: 1.5rem; align-items: center; }
+    nav .nav-links a {
+      font-family: 'Cinzel', serif; font-size: 0.75rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--charcoal); text-decoration: none;
+    }
+    nav .nav-links a:hover, nav .nav-links a.active { color: var(--sindoor); }
+    nav .nav-cta {
+      background: var(--sindoor); color: #fff;
+      font-family: 'Cinzel', serif; font-size: 0.72rem;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      text-decoration: none; padding: 0.45rem 1rem; border-radius: 2px;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      border-bottom: 1px solid var(--light-border);
+    }
+    .hero-eyebrow {
+      font-family: 'Caveat', cursive; font-size: 1.1rem;
+      color: var(--gold); margin-bottom: 0.75rem;
+    }
+    .hero h1 {
+      font-family: 'Cinzel', serif; font-weight: 700;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      color: var(--sindoor); line-height: 1.1; margin-bottom: 1rem;
+    }
+    .hero-sub {
+      font-family: 'Noto Serif', serif; font-style: italic;
+      font-size: 1.05rem; color: var(--muted);
+      max-width: 480px; margin: 0 auto;
+    }
+    .gold-line { width: 60px; height: 2px; background: var(--gold); margin: 2rem auto; }
+
+    /* SECTION */
+    .section-label {
+      font-family: 'Cinzel', serif; font-size: 0.72rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 0.4rem;
+    }
+
+    /* WHAT IS A BHOG */
+    .bhog-intro { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem; }
+    .bhog-intro h2 {
+      font-family: 'Cinzel', serif; font-size: clamp(1.4rem, 4vw, 2rem);
+      color: var(--charcoal); margin-bottom: 1.5rem;
+    }
+    .bhog-intro p { font-size: 1rem; color: var(--charcoal); margin-bottom: 1rem; }
+    .bhog-intro p em { color: var(--sindoor); font-style: normal; font-weight: 600; }
+
+    /* MENU */
+    .menu { background: var(--charcoal); padding: 4rem 1.5rem; }
+    .menu-inner { max-width: 820px; margin: 0 auto; }
+    .menu .section-label { color: var(--gold); text-align: center; }
+    .menu h2 {
+      font-family: 'Cinzel', serif; font-size: clamp(1.5rem, 4vw, 2.2rem);
+      color: #fff; text-align: center; margin-bottom: 0.5rem;
+    }
+    .menu-sub {
+      text-align: center; font-style: italic; color: rgba(255,255,255,0.65);
+      font-size: 0.9rem; margin-bottom: 3rem;
+    }
+    .dish-grid { display: grid; gap: 1.5rem; }
+    @media (min-width: 580px) { .dish-grid { grid-template-columns: 1fr 1fr; } }
+    .dish-card {
+      border: 1px solid rgba(201,168,76,0.3);
+      padding: 2rem 1.5rem;
+    }
+    .dish-card .dish-name {
+      font-family: 'Cinzel', serif; font-size: 1.3rem;
+      color: var(--gold); margin-bottom: 0.5rem;
+    }
+    .dish-card .dish-type {
+      font-family: 'Cinzel', serif; font-size: 0.68rem;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      color: rgba(201,168,76,0.6); margin-bottom: 1rem;
+    }
+    .dish-card p { font-size: 0.93rem; color: rgba(255,255,255,0.75); line-height: 1.7; }
+    .dish-features {
+      margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem;
+    }
+    .dish-feature {
+      font-family: 'Cinzel', serif; font-size: 0.65rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: rgba(201,168,76,0.8);
+      border: 1px solid rgba(201,168,76,0.3);
+      padding: 0.2rem 0.6rem;
+    }
+    .donation-note {
+      margin-top: 2.5rem; text-align: center;
+      border-top: 1px solid rgba(201,168,76,0.2);
+      padding-top: 2rem;
+      font-family: 'Noto Serif', serif; font-style: italic;
+      font-size: 0.95rem; color: rgba(255,255,255,0.7);
+    }
+    .donation-note strong { color: var(--gold); font-style: normal; }
+
+    /* ORDERING */
+    .ordering { padding: 4rem 1.5rem; max-width: 680px; margin: 0 auto; text-align: center; }
+    .ordering h2 {
+      font-family: 'Cinzel', serif; font-size: clamp(1.3rem, 4vw, 1.8rem);
+      color: var(--charcoal); margin-bottom: 1rem;
+    }
+    .ordering p { font-size: 0.95rem; color: var(--muted); margin-bottom: 2rem; }
+    .btn-primary {
+      display: inline-block; background: var(--sindoor); color: #fff;
+      font-family: 'Cinzel', serif; font-size: 0.8rem;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      text-decoration: none; padding: 1rem 2.5rem; border-radius: 2px;
+    }
+    .wa-number {
+      display: block; margin-top: 1rem;
+      font-family: 'Caveat', cursive; font-size: 1.1rem; color: var(--gold);
+    }
+    .ordering-note {
+      margin-top: 1.5rem; font-size: 0.82rem; color: #aaa;
+      font-style: italic;
+    }
+
+    /* RULES */
+    .rules { padding: 3rem 1.5rem; border-top: 1px solid var(--light-border); border-bottom: 1px solid var(--light-border); }
+    .rules-inner { max-width: 680px; margin: 0 auto; text-align: center; }
+    .rules h3 {
+      font-family: 'Cinzel', serif; font-size: 1rem;
+      color: var(--charcoal); margin-bottom: 1.5rem; letter-spacing: 0.05em;
+    }
+    .rules-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+    .rules-list li {
+      font-size: 0.9rem; color: var(--muted); font-style: italic;
+    }
+    .rules-list li::before { content: "·  "; color: var(--gold); font-style: normal; }
+
+    /* FOOTER */
+    footer {
+      text-align: center; padding: 2.5rem 1.5rem;
+      font-family: 'Noto Serif', serif; font-size: 0.82rem; color: #999;
+    }
+    footer a.site-link {
+      color: var(--sindoor); text-decoration: none;
+      font-family: 'Caveat', cursive; font-size: 1.05rem;
+    }
+    footer .footer-links {
+      display: flex; justify-content: center; gap: 2rem;
+      margin-top: 0.75rem; flex-wrap: wrap;
+    }
+    footer .footer-links a {
+      font-family: 'Cinzel', serif; font-size: 0.7rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: #aaa; text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/"><img src="RamSitaRam.png" alt="214" class="nav-logo" /></a>
+    <div class="nav-links">
+      <a href="/food" class="active">Food</a>
+      <a href="/remedies">Remedies</a>
+      <a href="/story">Story</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/916361769435?text=Jai%20Baba%20%F0%9F%99%8F%20I%27d%20like%20to%20order%20the%20Bh.OG%20food" target="_blank" rel="noopener">Order</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-eyebrow">Bh.OG Food</p>
+    <h1>A dish offered<br/>to Baba.</h1>
+    <p class="hero-sub">Cooked without onion or garlic. Offered to Baba Shri Neem Karoli Maharaj Ji before it reaches you.</p>
+    <div class="gold-line"></div>
+  </section>
+
+  <!-- WHAT IS A BHOG -->
+  <section class="bhog-intro">
+    <p class="section-label">The philosophy</p>
+    <h2>What is a Bh.OG?</h2>
+    <p>Bh.OG is a Bhog -- an offering. In our tradition, food is not cooked to sell. It is cooked to <em>offer</em>. To Baba. To the divine. And then, as prasad, it reaches you.</p>
+    <p>That is the only way we know how to cook. No onion. No garlic. The kind of food made in temple kitchens. The kind Swetta cooked at 2 AM without knowing why -- until Shravan carried it to Baba's shrine.</p>
+    <p>That became the dish. That became 214.</p>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu">
+    <div class="menu-inner">
+      <p class="section-label">The dishes</p>
+      <h2>What we offer</h2>
+      <p class="menu-sub">Home-cooked. No onion. No garlic. Fresh daily.</p>
+
+      <div class="dish-grid">
+        <div class="dish-card">
+          <div class="dish-name">Ghee Pongal</div>
+          <div class="dish-type">Main dish</div>
+          <p>Rice and moong dal slow-cooked in pure ghee with black pepper and cumin. The same pongal made in temple kitchens across South India -- earthy, warming, nourishing.</p>
+          <div class="dish-features">
+            <span class="dish-feature">No onion</span>
+            <span class="dish-feature">No garlic</span>
+            <span class="dish-feature">Pure ghee</span>
+            <span class="dish-feature">Temple style</span>
+          </div>
+        </div>
+
+        <div class="dish-card">
+          <div class="dish-name">Soya Curry</div>
+          <div class="dish-type">Accompaniment</div>
+          <p>Soya chunks in a tomato-based curry with fresh spices. High protein. Cooked without onion or garlic, the sattvic way. Served alongside the Pongal.</p>
+          <div class="dish-features">
+            <span class="dish-feature">No onion</span>
+            <span class="dish-feature">No garlic</span>
+            <span class="dish-feature">High protein</span>
+            <span class="dish-feature">Sattvic</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="donation-note">
+        <strong>₹12 from every plate</strong> is carried to Kainchi Dham Trust in your name.<br/>
+        You eat. You give. Without thinking about it.
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="rules">
+    <div class="rules-inner">
+      <h3>How we cook</h3>
+      <ul class="rules-list">
+        <li>No onion. No garlic. Always.</li>
+        <li>Cooked fresh for each order.</li>
+        <li>Pure ghee. Not refined oil.</li>
+        <li>Offered to Baba before it leaves our kitchen.</li>
+        <li>Delivered by WhatsApp. No app. No menu card. Just a message.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ORDERING -->
+  <section class="ordering">
+    <p class="section-label">Order</p>
+    <h2>Send us a message on WhatsApp</h2>
+    <p>No app. No delivery platform. Just a WhatsApp message. We confirm, cook, and get it to you.</p>
+    <a class="btn-primary" href="https://wa.me/916361769435?text=Jai%20Baba%20%F0%9F%99%8F%20I%27d%20like%20to%20order%20the%20Bh.OG%20food" target="_blank" rel="noopener">Order on WhatsApp</a>
+    <span class="wa-number">+91 63617 69435</span>
+    <p class="ordering-note">Currently serving Bengaluru. We will tell you if we can reach you.</p>
+  </section>
+
+  <footer>
+    <a class="site-link" href="/">214.co.in</a>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/remedies">Remedies</a>
+      <a href="/story">Story</a>
+    </div>
+    <p style="margin-top:1rem;">An offering of WishNeww Ventures.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+/* ============================================
+   214 SHARED STYLES
+   Brand: sindoor red, gold, offwhite, charcoal
+   ============================================ */
+
+:root {
+  --sindoor: #E34234;
+  --gold: #C9A84C;
+  --offwhite: #FAF7F0;
+  --charcoal: #2C2C2C;
+  --light-border: rgba(201,168,76,0.25);
+  --muted: #666;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--offwhite);
+  color: var(--charcoal);
+  font-family: 'Noto Serif', Georgia, serif;
+  line-height: 1.75;
+}
+
+/* NAV */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--offwhite);
+  border-bottom: 1px solid var(--light-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  gap: 1rem;
+}
+
+nav .nav-logo { height: 32px; width: auto; }
+
+nav .nav-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+nav .nav-links a {
+  font-family: 'Cinzel', serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--charcoal);
+  text-decoration: none;
+}
+
+nav .nav-links a:hover { color: var(--sindoor); }
+
+nav .nav-cta {
+  background: var(--sindoor);
+  color: #fff;
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.45rem 1rem;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* DIVIDERS */
+.gold-divider {
+  width: 60px;
+  height: 2px;
+  background: var(--gold);
+  margin: 2.5rem auto;
+}
+
+.section-label {
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* CTA BUTTON */
+.btn-primary {
+  display: inline-block;
+  background: var(--sindoor);
+  color: #fff;
+  font-family: 'Cinzel', serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.9rem 2.25rem;
+  border-radius: 2px;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1.5px solid var(--sindoor);
+  color: var(--sindoor);
+  font-family: 'Cinzel', serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.9rem 2.25rem;
+  border-radius: 2px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  border-top: 1px solid var(--light-border);
+  font-family: 'Noto Serif', serif;
+  font-size: 0.82rem;
+  color: #999;
+}
+
+footer a {
+  color: var(--sindoor);
+  text-decoration: none;
+  font-family: 'Caveat', cursive;
+  font-size: 1.05rem;
+}
+
+footer .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+footer .footer-links a {
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #aaa;
+  text-decoration: none;
+}
