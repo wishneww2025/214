@@ -63,18 +63,21 @@
     .wrap { max-width: 1080px; margin: 0 auto; }
     h1, h2, h3 { font-family: 'Cinzel', serif; line-height: 1.2; text-wrap: balance; }
     h2 { font-size: clamp(1.6rem, 4.5vw, 2.5rem); }
-    .hero { background: #B92B19; color: #FFF6EA; display: grid; padding: 3.5rem 1.5rem 0; gap: 2rem; justify-items: center; overflow: hidden; }
-    .hero-text { max-width: 520px; }
-    .hero h1 { font-size: clamp(3rem, 14vw, 5.6rem); font-weight: 700; line-height: 1; margin-bottom: 1.5rem; }
-    .hero p { font-size: 1.08rem; max-width: 30rem; }
+    .hero { position: relative; overflow: hidden; background: #0B0301; color: #FFF3DF; }
+    .hero-text { position: relative; z-index: 2; padding: 3.25rem 1.5rem 0; }
+    .hero h1 { font-size: clamp(3rem, 14.4vw, 6.2rem); font-weight: 700; line-height: 1; margin-bottom: 1.25rem; color: #FFE3B0; text-shadow: 0 0 60px rgba(255,150,50,0.45); }
+    .hero p { font-size: 1.1rem; max-width: 27rem; }
+    .hero-pic { position: absolute; bottom: 0; left: -62%; width: 172%; aspect-ratio: 3 / 2; }
+    .hero { padding-bottom: 92vw; }
+    .hero-pic img { width: 100%; height: 100%; display: block; -webkit-mask-image: linear-gradient(#0000, #000 22%); mask-image: linear-gradient(#0000, #000 22%); }
+    .hero-pic .glow { position: absolute; left: 61%; top: 56%; width: 70%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(closest-side, rgba(255,170,70,0.5), rgba(255,120,30,0.16) 45%, rgba(255,110,20,0)); mix-blend-mode: screen; animation: breathe 3.8s ease-in-out infinite; }
+    .hero-pic i { position: absolute; top: 52%; width: var(--s); height: var(--s); border-radius: 50%; background: #FFC36B; box-shadow: 0 0 8px 2px rgba(255,140,40,0.7); opacity: 0; animation: ember var(--t) linear var(--d) infinite; }
+    @keyframes breathe { 0%, 100% { opacity: 0.55; } 22% { opacity: 0.8; } 38% { opacity: 0.62; } 60% { opacity: 1; } 78% { opacity: 0.7; } }
+    @keyframes ember { 0% { opacity: 0; transform: translate(0, 0); } 12% { opacity: 0.9; } 70% { opacity: 0.5; } 100% { opacity: 0; transform: translate(var(--x), -300px); } }
+    @media (prefers-reduced-motion: reduce) { .hero-pic .glow, .hero-pic i { animation: none; } }
     .hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-top: 1.75rem; }
     .hero-links a { display: inline-flex; align-items: center; min-height: 48px; color: #FFF6EA; text-underline-offset: 5px; }
-    .hero-links .btn-light { background: #FFF6EA; color: #9E2213; padding: 0 1.6rem; font-weight: 600; text-decoration: none; border-radius: 2px; }
-    .niche { display: block; width: min(78vw, 400px); height: auto; }
-    .flame { transform-box: fill-box; }
-    .flame path { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 2.6s ease-in-out infinite; }
-    @keyframes flicker { 0%, 100% { transform: scale(1, 1); } 40% { transform: scale(0.95, 1.05); } 70% { transform: scale(1.03, 0.97); } }
-    @media (prefers-reduced-motion: reduce) { .flame path { animation: none; } }
+    .hero-links .btn-light { background: #FFE3B0; color: #5A1408; padding: 0 1.6rem; font-weight: 600; text-decoration: none; border-radius: 2px; }
 
     /* TWO FAVOURITES */
     .stars { display: grid; }
@@ -111,10 +114,19 @@
     .wa-number { display: block; width: max-content; margin: 0.75rem auto 0; padding: 0.5rem; font-size: 1.05rem; color: var(--charcoal); text-underline-offset: 5px; }
     #ordering, #perfume-oil, #rose-water { scroll-margin-top: 60px; }
 
+    @media (min-width: 700px) {
+      .hero { padding-bottom: 56vw; }
+      .hero-text { padding-left: 2.5rem; }
+      .hero-pic { left: 0; width: 100%; }
+    }
+    @media (min-width: 1100px) {
+      .hero { padding: 0; min-height: min(760px, calc(100vh - 68px)); display: flex; align-items: center; }
+      .hero-text { padding: 4rem 1.5rem 4rem max(2.5rem, calc((100vw - 1180px) / 2)); }
+      .hero h1 { font-size: min(6.9vw, 6.6rem); }
+      .hero-pic { left: auto; right: 0; transform: translateX(12%); top: 0; bottom: auto; width: auto; height: 100%; }
+      .hero-pic img { -webkit-mask-image: linear-gradient(90deg, #0000, #000 30%); mask-image: linear-gradient(90deg, #0000, #000 30%); }
+    }
     @media (min-width: 820px) {
-      .hero { grid-template-columns: minmax(0, 520px) minmax(0, 440px); justify-content: center; align-items: center; gap: 5rem; padding-top: 3rem; }
-      .hero-text { padding-bottom: 3rem; }
-      .niche { width: 100%; align-self: end; }
       .stars { grid-template-columns: 1fr 1fr; }
       .star { padding: 4rem 3rem; }
       .strip { grid-template-columns: repeat(6, 1fr); }
@@ -164,20 +176,15 @@
   </nav>
 
   <section class="hero">
+    <div class="hero-pic" aria-hidden="true"><img src="/hero-flame.jpg" width="1344" height="896" alt="" fetchpriority="high" /><span class="glow"></span><i style="left:57%;--d:2.7s;--t:10.6s;--x:11px;--s:3px"></i><i style="left:52%;--d:0.6s;--t:9.0s;--x:-13px;--s:2px"></i><i style="left:57%;--d:4.7s;--t:8.8s;--x:49px;--s:3px"></i><i style="left:53%;--d:2.4s;--t:11.7s;--x:-47px;--s:3px"></i><i style="left:58%;--d:1.7s;--t:8.5s;--x:30px;--s:3px"></i><i style="left:52%;--d:7.6s;--t:8.7s;--x:-1px;--s:3px"></i><i style="left:55%;--d:2.2s;--t:8.4s;--x:20px;--s:3px"></i><i style="left:50%;--d:8.2s;--t:9.9s;--x:-11px;--s:3px"></i><i style="left:63%;--d:3.8s;--t:8.4s;--x:7px;--s:3px"></i><i style="left:57%;--d:2.7s;--t:11.1s;--x:-45px;--s:2px"></i><i style="left:51%;--d:4.2s;--t:12.0s;--x:16px;--s:4px"></i><i style="left:72%;--d:3.1s;--t:12.0s;--x:-25px;--s:2px"></i></div>
     <div class="hero-text">
-      <h1>Faith Over Fear</h1>
+      <h1>Faith<br />Over Fear</h1>
       <p>Simple, energised home remedies. The same practices that have served households for generations.</p>
       <div class="hero-links">
         <a class="btn-light" href="#perfume-oil">See our two favourites</a>
         <a href="#ordering">How ordering works</a>
       </div>
     </div>
-    <svg class="niche" viewBox="0 0 440 480" aria-hidden="true" focusable="false">
-      <path d="M40 480V230C40 120 130 70 220 14 310 70 400 120 400 230V480Z" fill="#8F1D10"/>
-      <path d="M72 480V240C72 146 150 102 220 56 290 102 368 146 368 240V480Z" fill="#6E140A"/>
-      <defs><radialGradient id="g0"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.75"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><clipPath id="in"><path d="M72 430V240C72 146 150 102 220 56 290 102 368 146 368 240V430Z"/></clipPath><circle cx="246" cy="262" r="210" fill="url(#g0)" clip-path="url(#in)"/>
-      <rect x="40" y="430" width="360" height="50" fill="#A62A19"/>
-      <g transform="translate(205 366) scale(1.55)"><path d="M-62 0C-50 40-24 48 0 48S50 40 74-6C48 4-30 6-62 0Z" fill="#C9822A"/><path d="M-62 0C-30-12 40-14 74-6 48 6-30 8-62 0Z" fill="#E7AE4B"/><path d="M-48 0C-24-7 36-9 60-5 40 3-26 4-48 0Z" fill="#FFE09A"/></g><g class="flame" transform="translate(302 360) scale(1.75)"><path d="M0 0C-15-9-13-27 0-48 13-27 15-9 0 0Z" fill="#F2A12B"/><path d="M0-3C-7-9-6-19 0-30 6-19 7-9 0-3Z" fill="#FFE9A6"/></g><g transform="translate(92 424) rotate(313) scale(0.9)"><path d="M0 0C-13-8-15-24 0-32 15-24 13-8 0 0Z" fill="#E98A92"/><path d="M0-3C-3-12-2-20 0-26" stroke="#fff" stroke-opacity=".3" fill="none"/></g><g transform="translate(120 440) rotate(95) scale(1.1)"><path d="M0 0C-13-8-15-24 0-32 15-24 13-8 0 0Z" fill="#DB5C69"/><path d="M0-3C-3-12-2-20 0-26" stroke="#fff" stroke-opacity=".3" fill="none"/></g><g transform="translate(330 430) rotate(173) scale(1)"><path d="M0 0C-13-8-15-24 0-32 15-24 13-8 0 0Z" fill="#C93A4B"/><path d="M0-3C-3-12-2-20 0-26" stroke="#fff" stroke-opacity=".3" fill="none"/></g><g transform="translate(362 418) rotate(171) scale(1)"><path d="M0 0C-13-8-15-24 0-32 15-24 13-8 0 0Z" fill="#C93A4B"/><path d="M0-3C-3-12-2-20 0-26" stroke="#fff" stroke-opacity=".3" fill="none"/></g><g transform="translate(306 446) rotate(194) scale(0.8)"><path d="M0 0C-13-8-15-24 0-32 15-24 13-8 0 0Z" fill="#C93A4B"/><path d="M0-3C-3-12-2-20 0-26" stroke="#fff" stroke-opacity=".3" fill="none"/></g><g transform="translate(150 452) rotate(216) scale(0.8)"><path d="M0 0C-13-8-15-24 0-32 15-24 13-8 0 0Z" fill="#E98A92"/><path d="M0-3C-3-12-2-20 0-26" stroke="#fff" stroke-opacity=".3" fill="none"/></g></svg>
   </section>
 
   <section class="stars">
